@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ads-uploader",
+  "displayName": "Ads Uploader for Meta Ads",
+  "description": "Launch, edit and duplicate Meta ads from Antigravity: copy a winning ad's settings, bulk upload creatives, keep post engagement, approve in your Agent Inbox.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show my Meta ad accounts and last week's best ads",
+    "Launch the videos in this folder as new ads copying my best ad's settings",
+    "Duplicate my best post into a new ad set and keep its likes and comments"
+  ],
+  "author": {
+    "name": "Pingzu Digital LLC",
+    "email": "support@adsuploader.com",
+    "url": "https://adsuploader.com"
+  },
+  "homepage": "https://adsuploader.com/meta-ads-mcp",
+  "repository": "https://github.com/adsuploader/antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "meta-ads",
+    "facebook-ads",
+    "instagram-ads",
+    "advertising",
+    "bulk-upload",
+    "creative-testing",
+    "reporting",
+    "agent-inbox",
+    "mcp"
+  ]
+}
