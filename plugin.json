@@ -3,7 +3,7 @@
   "name": "ads-uploader",
   "displayName": "Ads Uploader for Meta Ads",
   "description": "Launch, edit and duplicate Meta ads from Antigravity: copy a winning ad's settings, bulk upload creatives, keep post engagement, approve in your Agent Inbox.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Show my Meta ad accounts and last week's best ads",
@@ -15,7 +15,7 @@
     "email": "support@adsuploader.com",
     "url": "https://adsuploader.com"
   },
-  "homepage": "https://adsuploader.com/meta-ads-mcp",
+  "homepage": "https://adsuploader.com/meta-ads-mcp/antigravity?utm_source=antigravity-plugin&utm_medium=listing",
   "repository": "https://github.com/adsuploader/antigravity-plugin",
   "license": "MIT",
   "keywords": [

@@ -6,7 +6,9 @@ It works on its own end to end, or alongside the Ads Uploader web app, where age
 
 **You need an Ads Uploader account and a connected Meta account with the permissions for the work you ask for. The 7-day free trial (no card needed) includes full MCP, CLI and API access.**
 
-[See the workflow](https://adsuploader.com/meta-ads-mcp) · [MCP docs](https://adsuploader.com/docs/automation/mcp) · [Plans and pricing](https://adsuploader.com/pricing)
+**You set the rules.** Teach Antigravity your business, how you buy media and your SOPs, and it decides within them. Ads Uploader carries out its changes and adds no AI optimisation or suggestions of its own.
+
+[Setup for Antigravity](https://adsuploader.com/meta-ads-mcp/antigravity) · [MCP docs](https://adsuploader.com/docs/automation/mcp) · [Plans and pricing](https://adsuploader.com/pricing)
 
 ## Install
 
@@ -35,7 +37,7 @@ agy mcp add ads-uploader https://adsuploader.com/api/mcp
 | `duplicate-keep-engagement` | Duplicates ads by post ID so likes, comments and shares carry over. |
 | `edit-live-campaigns` | Edits live campaigns, ad sets and ads with a preview and undo. |
 | `agent-inbox-approvals` | Sends proposed changes to your Agent Inbox to approve. |
-| `weekly-review` | Reviews last week's results and suggests what to scale, fix or pause. |
+| `weekly-review` | Reviews last week's results against your rules and queues what to scale, fix or pause for your approval. |
 | `ads-mcp` | The full reference for every Ads Uploader tool. |
 
 ## Safety
