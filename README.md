@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Ads Uploader for Meta Ads, in Google Antigravity" width="100%">
+</p>
+
 # Ads Uploader for Meta Ads
 
 Launch new Meta ads that copy the settings of an ad you already run, straight from your computer or a Google Drive, Dropbox or Frame.io folder. Build carousels and Multi Media ads, run partnership ads, duplicate ads by post ID while keeping their likes, comments and shares, and edit live campaigns with preview and undo. Every change your agent proposes carries a note explaining why, which you read, edit and approve in your Agent Inbox.
